@@ -2,6 +2,18 @@
 
 ---
 
+## Session: 31 October 2026
+
+### Completed Tasks
+
+#### 1. Issue 30 — RB Weekly AI Brief (30 Oct 2026)
+- **brief.html:** Featured block updated to №30 / 30 Oct 2026 / UK Budget AI standout; PDF download link updated to Issue 30; №29 added as top archive row
+- **resources.html:** Recent issues panel updated to №30, №29, №28 (№27 dropped)
+- **index.html:** Brief preview widget updated to №30 · 30 Oct with three new bullets
+- **PDF copied:** `briefs/RB Weekly AI Brief - Issue 30 - 30.10.2026.pdf`
+
+---
+
 ## Session: 23 October 2026
 
 ### Completed Tasks
