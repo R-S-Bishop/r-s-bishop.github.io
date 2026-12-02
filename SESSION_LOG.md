@@ -2,6 +2,15 @@
 
 ---
 
+## Session: 2 December 2026
+
+### Completed Tasks
+
+#### 1. Silicon to Inference — finale link text
+- **silicon-to-inference.html:** Finale link to the reference guide changed from "Explore all 125 cards →" to "Explore the full card deck →"
+
+---
+
 ## Session: 31 October 2026
 
 ### Completed Tasks
