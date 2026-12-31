@@ -847,7 +847,7 @@ h3 {
 .vigil-panel[hidden] { display: none; }
 .vigil-panel a { display: block; border-radius: var(--radius-md); }
 .vigil-panel a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-.vigil-panel img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); box-shadow: 0 0 0 1px rgba(255,255,255,0.25); }
+.vigil-panel img { display: block; width: 100%; height: auto; border: 3px solid var(--rb-gold-accent); border-radius: var(--radius-md); }
 .vigil-panel figcaption { font-size: 15px; color: #D5DAE1; margin-top: 12px; }
 .vigil-panel figcaption span { display: block; font-size: 14px; margin-top: 4px; }
 .vigil-panel figcaption strong { color: #fff; font-weight: 600; }

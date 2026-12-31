@@ -13,6 +13,7 @@
 #### 1. New Page — Selected work (`work.html`)
 - Three examples: Vigil (AI application, in live pilot since November 2026), the AI risk-of-bias validation preprint, and the ISPOR Europe 2026 poster on generative AI policy in HTA
 - Vigil section shows five screenshots, one per stage, switched with buttons beneath the image; all captioned "Demonstration practice and data"
+- Screenshots framed in the site gold (`--rb-gold-accent`) to separate them from the dark background
 - **Files added:** `work.html`, `vigil-1.webp`, `vigil-2.webp`, `vigil-3.webp`, `vigil-4.webp`, `vigil-5.webp`
 
 #### 2. Navigation, footer and banner — all 12 content pages
@@ -25,7 +26,7 @@
 
 #### 3. Homepage — `index.html`
 - Hero, page title and descriptions now cover AI strategy and tools
-- New flashcard section with three cards to try
+- New flashcard section with three cards to try; titles, themes and definitions copied word for word from the live AI flashcards (fixed text, so update here if those cards change)
 - Services rewritten as four tiles: Design and build AI tools; Decide where AI fits; Test and govern AI; Train your team
 - Proof section updated: "13 years" → "Since 2013", plus the validation study and ISPOR poster
 - AI Brief section marked as currently paused (30 issues, March to October 2026)
