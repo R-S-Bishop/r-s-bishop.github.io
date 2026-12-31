@@ -671,6 +671,9 @@ h3 {
 .featured-insight__kicker { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rb-teal-primary); margin-bottom: 12px; }
 .featured-insight__title { font-family: var(--font-display); font-weight: 900; font-size: 28px; color: var(--rb-ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px; }
 .featured-insight__intro { font-size: 16px; color: var(--rb-mute); line-height: 1.65; margin-bottom: 18px; }
+.poster-thumb { display: block; justify-self: center; width: 100%; max-width: 360px; border: 1px solid rgba(31,41,55,0.15); border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 10px 28px rgba(31,41,55,0.12); }
+.poster-thumb img { display: block; width: 100%; height: auto; }
+.poster-thumb:focus-visible { outline: 3px solid var(--rb-teal-primary); outline-offset: 3px; }
 .featured-insight__date { font-family: var(--font-mono); font-size: 11px; color: var(--rb-mute); }
 .findings-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 10px 32px; margin-bottom: 22px; list-style: none; padding: 0; }
 .finding-item { display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; color: var(--rb-mute); line-height: 1.5; }

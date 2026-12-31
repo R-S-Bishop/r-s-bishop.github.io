@@ -46,7 +46,8 @@
 - **reference-guide.html:** Retitled "AI Flashcards"; guide embedded at full width; bespoke HEOR edition panel removed
 - **brief.html:** Marked as currently paused, with all 30 issues still available
 - **ai-literacy.html:** Written analysis now described as available under "most episodes"
-- **insights.html:** ISPOR Europe 2026 poster added as the first featured item, with links to the poster PDF and abstract
+- **insights.html:** ISPOR Europe 2026 poster added as the first featured item, with a picture of the poster and links to the PDF and abstract
+- **Files added:** `ispor-europe-2026-poster.webp`
 
 #### 7. Privacy policy — `privacy.html`
 - Now covers AI Brief sign-ups (EmailOctopus), Google reCAPTCHA and YouTube videos; last updated December 2026
