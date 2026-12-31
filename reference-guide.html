@@ -7,8 +7,8 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0JWHPFXC8B"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0JWHPFXC8B');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI &amp; ML Reference Guide — Ryan Bishop Consulting Ltd</title>
-  <meta name="description" content="A public, interactive reference guide — from classical ML through foundation models and agentic AI. Free.">
+  <title>AI Flashcards: AI &amp; ML Reference Guide — Ryan Bishop Consulting Ltd</title>
+  <meta name="description" content="Free, plain-English AI flashcards, from classical machine learning to agentic AI and governance.">
   <link rel="canonical" href="https://ryanbishop.co.uk/reference-guide.html">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -16,12 +16,12 @@
   <link rel="stylesheet" href="styles.css">
   <style>
     /* Override iframe sizing for the embed layout */
-    .ref-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+    .ref-embed-wrap--full { height: 1180px; }
     .ref-caption-row { display: flex; justify-content: flex-start; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 16px; }
     .ref-caption-mono { font-family: var(--font-mono); font-size: 12px; color: var(--rb-mute); }
     .ref-open-link { font-size: 14.5px; font-weight: 700; color: var(--rb-teal-primary); text-decoration: none; border-bottom: 2px solid var(--rb-teal-primary); padding-bottom: 2px; }
     .ref-open-link:hover { color: var(--rb-teal-dark); border-bottom-color: var(--rb-teal-dark); }
-    @media (max-width: 900px) { .ref-pair { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .ref-embed-wrap--full { height: 85vh; min-height: 560px; } }
   </style>
 </head>
 <body>
@@ -36,13 +36,14 @@
     <nav class="site-nav__links">
       <a href="index.html" class="site-nav__link">Home</a>
       <a href="about.html" class="site-nav__link">About</a>
+      <a href="work.html" class="site-nav__link">Selected work</a>
       <div class="site-nav__dropdown-wrap">
         <a href="resources.html" class="site-nav__link active">Resources</a>
         <button class="site-nav__caret-btn" aria-expanded="false" aria-label="Open Resources menu" aria-haspopup="true"><span class="site-nav__caret">▾</span></button>
         <div class="site-nav__dropdown" role="menu">
-          <a href="brief.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title gold">AI Brief</div><div class="site-nav__dropdown-item-desc">Weekly healthcare-AI digest</div></a>
-          <a href="ai-literacy.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title">AI Literacy</div><div class="site-nav__dropdown-item-desc">Plain-English explainers</div></a>
-          <a href="reference-guide.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title ink">AI &amp; ML Reference</div><div class="site-nav__dropdown-item-desc">Interactive guide</div></a>
+          <a href="reference-guide.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title ink">AI Flashcards</div><div class="site-nav__dropdown-item-desc">Key AI ideas, one card each</div></a>
+          <a href="brief.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title gold">AI Brief</div><div class="site-nav__dropdown-item-desc">Healthcare-AI digest</div></a>
+          <a href="ai-literacy.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title">AI Literacy</div><div class="site-nav__dropdown-item-desc">Video explainers</div></a>
           <a href="silicon-to-inference.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title ink">From Silicon to Inference</div><div class="site-nav__dropdown-item-desc">An interactive journey</div></a>
           <a href="insights.html" class="site-nav__dropdown-item"><div class="site-nav__dropdown-item-title gold">Insights</div><div class="site-nav__dropdown-item-desc">Long-form analysis</div></a>
         </div>
@@ -53,55 +54,30 @@
     <button class="site-nav__toggle" aria-label="Toggle navigation">&#9776;</button>
   </div>
 </header>
-<div class="announcement-banner">Our abstract, “Current GenAI Policy In HTA: The Missing Mandate And Implications For Industry,” has been accepted for poster presentation at ISPOR Europe 2026 in Vienna.</div>
+<div class="announcement-banner">Our poster on generative AI policy in HTA was presented at ISPOR Europe 2026. <a href="https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-5-4/current-genai-policy-in-hta-the-missing-mandate-and-implications-for-industry" target="_blank" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;">Read it →</a></div>
 
 <div class="page-header">
-  <div class="page-header__kicker">Resources · AI &amp; ML Reference Guide</div>
-  <h1 class="page-header__title">From classical ML through foundation models and agentic AI.</h1>
-  <p class="page-header__sub">A public, interactive reference guide — built in the open to consolidate my own learning in AI &amp; Digital Transformation, with a search function for quick lookup. Free, and the canonical map I point people to.</p>
+  <div class="page-header__kicker">AI flashcards</div>
+  <h1 class="page-header__title">AI literacy, one card at a time.</h1>
+  <p class="page-header__sub">Plain-English flashcards on the ideas behind AI, from classical machine learning to agentic AI and governance. Free for anyone to use, and regularly updated. Search for a term, or pick a theme and flip through.</p>
 </div>
 
-<!-- Embed pair -->
-<section class="section-wrap" style="padding-bottom:40px;">
-  <div class="ref-pair">
-    <!-- Live embed — teal-framed, no exposed URL, scrolling disabled -->
-    <div class="ref-embed-wrap">
-      <iframe
-        src="https://ryanbishop.co.uk/ai-portfolio/AI_ML_Reference_Guide.html"
-        title="AI &amp; ML Reference Guide"
-        loading="lazy"
-        scrolling="no"
-        style="border:none;width:182%;height:182%;transform:scale(0.55);transform-origin:top left;display:block;"
-      ></iframe>
-    </div>
-    <!-- HEOR bespoke edition teaser -->
-    <div class="heor-teaser">
-      <div class="heor-teaser__kicker">For teams</div>
-      <h3 class="heor-teaser__title">A bespoke edition for your domain.</h3>
-      <p class="heor-teaser__body">The public guide covers AI &amp; ML in general. For pharma and market-access teams, I build private, <strong style="color:#fff;">HEOR-specific reference editions</strong> — mapped to your methods, your evidence standards, and your governance, so your people share one accurate vocabulary.</p>
-      <div class="heor-teaser__bullets">
-        <div class="heor-teaser__bullet">Tailored to HEOR, pricing &amp; market-access workflows</div>
-        <div class="heor-teaser__bullet">Worked examples in your therapeutic areas</div>
-        <div class="heor-teaser__bullet">Hosted privately for your team — kept current</div>
-      </div>
-      <div>
-        <a href="contact.html" class="btn btn-gold">Enquire about a bespoke edition →</a>
-        <div class="heor-teaser__cta-note">Commissioned engagement · scoped to your team</div>
-      </div>
-    </div>
+<!-- Flashcards -->
+<section class="section-wrap" style="padding-bottom:56px;">
+  <div class="ref-caption-row" style="margin:0 0 18px;">
+    <a href="https://ryanbishop.co.uk/ai-portfolio/AI_ML_Reference_Guide.html" target="_blank" rel="noopener" class="btn btn-primary">Open full screen →</a>
+    <a href="silicon-to-inference.html" class="ref-open-link">See the cards in action: From Silicon to Inference →</a>
   </div>
-  <div class="ref-caption-row">
-    <span class="ref-caption-mono">Live · interactive · always free</span>
-    <a href="https://ryanbishop.co.uk/ai-portfolio/AI_ML_Reference_Guide.html" target="_blank" rel="noopener" class="ref-open-link">Open in a full window →</a>
-    <a href="silicon-to-inference.html" class="ref-open-link">See the cards in action — From Silicon to Inference →</a>
+  <div class="ref-embed-wrap ref-embed-wrap--full">
+    <iframe src="https://ryanbishop.co.uk/ai-portfolio/AI_ML_Reference_Guide.html" title="AI flashcards" style="border:none;width:100%;height:100%;display:block;"></iframe>
   </div>
 </section>
 
 <footer class="site-footer">
   <div class="site-footer__inner">
-    <div><div class="site-footer__brand-logo"><img src="logo-white.png" alt="Ryan Bishop"><span>Ryan Bishop Consulting Ltd</span></div><p class="site-footer__brand-text">AI strategy for pharmaceutical and healthcare organisations — grounded in over thirteen years of evidence work. Surrey, UK.</p></div>
-    <div><div class="site-footer__col-head">Navigate</div><div class="site-footer__col-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div>
-    <div><div class="site-footer__col-head">Resources</div><div class="site-footer__col-links"><a href="brief.html">AI Brief</a><a href="ai-literacy.html">AI Literacy</a><a href="reference-guide.html">AI &amp; ML Reference</a><a href="silicon-to-inference.html">From Silicon to Inference</a><a href="insights.html">Insights</a></div></div>
+    <div><div class="site-footer__brand-logo"><img src="logo-white.png" alt="Ryan Bishop"><span>Ryan Bishop Consulting Ltd</span></div><p class="site-footer__brand-text">AI strategy and tools for pharmaceutical and healthcare organisations — grounded in pharmaceutical evidence work since 2013. Surrey, UK.</p></div>
+    <div><div class="site-footer__col-head">Navigate</div><div class="site-footer__col-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="work.html">Selected work</a><a href="contact.html">Contact</a></div></div>
+    <div><div class="site-footer__col-head">Resources</div><div class="site-footer__col-links"><a href="reference-guide.html">AI Flashcards</a><a href="brief.html">AI Brief</a><a href="ai-literacy.html">AI Literacy</a><a href="silicon-to-inference.html">From Silicon to Inference</a><a href="insights.html">Insights</a></div></div>
     <div><div class="site-footer__col-head">Connect</div><div class="site-footer__col-links"><a href="mailto:ryan@ryanbishop.co.uk">ryan@ryanbishop.co.uk</a><a href="https://www.linkedin.com/in/ryan-bishop-66248164/" target="_blank" rel="noopener">LinkedIn</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div></div>
   </div>
   <div class="site-footer__bottom"><span>© 2026 Ryan Bishop Consulting Ltd. All rights reserved.</span><span>BCS — The Chartered Institute for IT</span></div>

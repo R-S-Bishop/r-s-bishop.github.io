@@ -2,6 +2,65 @@
 
 ---
 
+## Session: 31 December 2026
+
+### Context
+- Sitewide update to bring the website in line with Ryan's current CV and to present the site as a professional consultancy
+- Published through a pull request; working branch merged to `main` by Ryan
+
+### Completed Tasks
+
+#### 1. New Page — Selected work (`work.html`)
+- Three examples: Vigil (AI application, in live pilot since November 2026), the AI risk-of-bias validation preprint, and the ISPOR Europe 2026 poster on generative AI policy in HTA
+- Vigil section shows five screenshots, one per stage, switched with buttons beneath the image; all captioned "Demonstration practice and data"
+- **Files added:** `work.html`, `vigil-1.webp`, `vigil-2.webp`, `vigil-3.webp`, `vigil-4.webp`, `vigil-5.webp`
+
+#### 2. Navigation, footer and banner — all 12 content pages
+- "Selected work" added to the main navigation and footer
+- "AI & ML Reference" renamed "AI Flashcards" and moved to the top of the Resources menu
+- Announcement banner now says the ISPOR Europe 2026 poster was presented, with a link to it
+- Footer wording: "over thirteen years of evidence work" → "pharmaceutical evidence work since 2013"
+- `silicon-to-inference.html` has its own layout, so only its banner changed
+- `expertise.html` and `portfolio.html` unchanged — both are redirect stubs
+
+#### 3. Homepage — `index.html`
+- Hero, page title and descriptions now cover AI strategy and tools
+- New flashcard section with three cards to try
+- Services rewritten as four tiles: Design and build AI tools; Decide where AI fits; Test and govern AI; Train your team
+- Proof section updated: "13 years" → "Since 2013", plus the validation study and ISPOR poster
+- AI Brief section marked as currently paused (30 issues, March to October 2026)
+
+#### 4. About — `about.html`
+- Career timeline expanded to list each role, in line with the CV
+- Added "Study and community" and "Publications and posters" sections; MA completion date now 2027
+
+#### 5. Contact — `contact.html`
+- Shorter introduction; "What I'm open to", "Current status" and "What makes conversations valuable" replaced with a three-step "What happens next"
+
+#### 6. Resources — `resources.html`, `reference-guide.html`, `brief.html`, `ai-literacy.html`
+- **resources.html:** Flashcards now featured first; AI Brief marked as paused; From Silicon to Inference has its own card
+- **reference-guide.html:** Retitled "AI Flashcards"; guide embedded at full width; bespoke HEOR edition panel removed
+- **brief.html:** Marked as currently paused, with all 30 issues still available
+- **ai-literacy.html:** Written analysis now described as available under "most episodes"
+
+#### 7. Privacy policy — `privacy.html`
+- Now covers AI Brief sign-ups (EmailOctopus), Google reCAPTCHA and YouTube videos; last updated December 2026
+
+#### 8. Styles and sitemap — `styles.css`, `sitemap.xml`
+- Styles added for the Selected work page, flashcards and contact steps
+- `work.html` added to the sitemap; `lastmod` set to 2026-12-30 on the updated pages
+
+### Preview QC ✅
+- All internal links, images and page anchors resolve
+- All 12 content pages load without script errors at desktop and mobile widths
+- All five Vigil screenshots load and switch correctly
+
+### Post-Deploy Actions Required
+- Check the live site after merging
+- Resubmit the sitemap in Google Search Console and request indexing of `work.html`
+
+---
+
 ## Session: 2 December 2026
 
 ### Completed Tasks
