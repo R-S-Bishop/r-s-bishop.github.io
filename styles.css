@@ -363,13 +363,14 @@ h3 {
   line-height: 1.12;
   letter-spacing: -0.025em;
   color: var(--rb-ink);
+  text-wrap: pretty;
 }
 .page-header__sub {
   font-size: 18px;
   color: var(--rb-mute);
   line-height: 1.6;
   margin-top: 20px;
-  max-width: 700px;
+  text-wrap: pretty;
 }
 
 /* ------------------------------------------------------------------ Footer */
