@@ -26,7 +26,10 @@
 
 #### 3. Homepage — `index.html`
 - Hero, page title and descriptions now cover AI strategy and tools
-- New flashcard section with three cards to try; titles, themes and definitions copied word for word from the live AI flashcards (fixed text, so update here if those cards change)
+- New flashcard section with three cards from the AI flashcards deck, in the deck's own design: theme badge, emoji pair, title and subtitle on the front; definition, key characteristics and examples on the back
+- Cards are linked to the live deck by `flashcards.js`, so edits to those three cards appear on the homepage automatically. They are matched by title: if a card is renamed, update `data-card` in `index.html`
+- A built-in copy of the three cards in `index.html` shows if the deck can't be loaded
+- **Files added:** `flashcards.js`
 - Services rewritten as four tiles: Design and build AI tools; Decide where AI fits; Test and govern AI; Train your team
 - Proof section updated: "13 years" → "Since 2013", plus the validation study and ISPOR poster
 - AI Brief section marked as currently paused (30 issues, March to October 2026)
