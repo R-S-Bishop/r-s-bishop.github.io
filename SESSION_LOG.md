@@ -19,7 +19,7 @@
 #### 2. Navigation, footer and banner — all 12 content pages
 - "Selected work" added to the main navigation and footer
 - "AI & ML Reference" renamed "AI Flashcards" and moved to the top of the Resources menu
-- Announcement banner now says the ISPOR Europe 2026 poster was presented, with a link to it
+- Announcement banner now says the ISPOR Europe 2026 poster was presented, linking to its section on the Insights page
 - Footer wording: "over thirteen years of evidence work" → "pharmaceutical evidence work since 2013"
 - `silicon-to-inference.html` has its own layout, so only its banner changed
 - `expertise.html` and `portfolio.html` unchanged — both are redirect stubs
@@ -41,11 +41,12 @@
 #### 5. Contact — `contact.html`
 - Shorter introduction; "What I'm open to", "Current status" and "What makes conversations valuable" replaced with a three-step "What happens next"
 
-#### 6. Resources — `resources.html`, `reference-guide.html`, `brief.html`, `ai-literacy.html`
+#### 6. Resources — `resources.html`, `reference-guide.html`, `brief.html`, `ai-literacy.html`, `insights.html`
 - **resources.html:** Flashcards now featured first; AI Brief marked as paused; From Silicon to Inference has its own card
 - **reference-guide.html:** Retitled "AI Flashcards"; guide embedded at full width; bespoke HEOR edition panel removed
 - **brief.html:** Marked as currently paused, with all 30 issues still available
 - **ai-literacy.html:** Written analysis now described as available under "most episodes"
+- **insights.html:** ISPOR Europe 2026 poster added as the first featured item, with links to the poster PDF and abstract
 
 #### 7. Privacy policy — `privacy.html`
 - Now covers AI Brief sign-ups (EmailOctopus), Google reCAPTCHA and YouTube videos; last updated December 2026
