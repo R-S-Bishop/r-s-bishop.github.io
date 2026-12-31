@@ -66,6 +66,9 @@
 - Check the live site after merging
 - Resubmit the sitemap in Google Search Console and request indexing of `work.html`
 
+### Known / Outstanding
+- Updated professional photo to replace `ryan-bishop-photo.jpg`
+
 ---
 
 ## Session: 2 December 2026
